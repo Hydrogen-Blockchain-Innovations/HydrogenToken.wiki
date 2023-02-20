@@ -1,1 +1,1 @@
-Welcome to the HydrogenToken wiki!
+Welcome to the Hydrogen Innovations Token wiki!
